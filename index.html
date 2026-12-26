@@ -311,6 +311,16 @@ button{touch-action:manipulation}
 .icoa-home-fixed{position:fixed!important;left:10px!important;bottom:10px!important;z-index:9999!important}
 @media print{.icoa-home-link{display:none!important}}
 </style>
+
+<style id="icoa-phone-fix6">
+/* スマホ表示崩れ修正: ツールバーを2段にして右側が切れないようにする */
+@media(max-width:700px){
+ .toolbar{flex-wrap:wrap;justify-content:flex-start;overflow:visible;white-space:normal;height:auto;min-height:0;padding:5px 6px;gap:5px}
+ .toolbar .icoa-home-link{padding:0 11px!important;font-size:14px!important}
+ .toolbar .home-link{margin-right:0}
+ .segment button{font-size:11.5px;padding:6px 7px;min-height:32px}
+}
+</style>
 </head>
 <body>
 <div class="app">
